@@ -1,0 +1,14 @@
+{
+ "method": "ATTEST",
+ "setting": "hybrid",
+ "budget": 10,
+ "task": "VideoPlaceOrder",
+ "policy_files": {
+  "controller.py": "5a32ef09f2808665ebc5df9e97c8feeef692d707651e4d80224deb5bf6fac189",
+  "vpo_cube.py": "96850544edcd5911732f359d74c30875a6a1be5b75304092608d30edc0aeef34",
+  "vpo_plan.py": "e1a00af7ca2d1a490d0818ffdfe0ad1cd904b4a4bacb4f87200b15f367664253",
+  "vpo_swap.py": "ff3e0742afb4e3499d7496d1cfbbd30a06e1d0fb339db9a1b94c1da15bb18858",
+  "vpo_track.py": "630b94a925bcf911d20112770ad64e6da72bc46374aa0381e707757d62c38325"
+ },
+ "evaluation_episodes": 50
+}

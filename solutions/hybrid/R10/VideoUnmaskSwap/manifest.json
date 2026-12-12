@@ -1,0 +1,12 @@
+{
+ "method": "ATTEST",
+ "setting": "hybrid",
+ "budget": 10,
+ "task": "VideoUnmaskSwap",
+ "policy_files": {
+  "controller.py": "db218eea143f9902451d4aa4e1b1294e18d9fa6c2e6e4a8cf0634672be561552",
+  "memory.py": "bf57ae51991161727480b79c99a7560cc2be2f8db940054a745b085be6c8b67f",
+  "perception.py": "805c69ffa8680d458be91ceb33c2f842dbfde69160783d6569f1b0ac61daebf7"
+ },
+ "evaluation_episodes": 50
+}

@@ -1,0 +1,11 @@
+{
+ "method": "ATTEST",
+ "setting": "hybrid",
+ "budget": 10,
+ "task": "VideoUnmask",
+ "policy_files": {
+  "controller.py": "860ac5baad47b506beb527173c6eef57b84e62f2c65f245c68020d34df7367ab",
+  "perception.py": "7731fddeb16e59d07066b213de451403a4b6107f3555e914b3292e11d7628de5"
+ },
+ "evaluation_episodes": 50
+}

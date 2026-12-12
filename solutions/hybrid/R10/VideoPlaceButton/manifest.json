@@ -1,0 +1,11 @@
+{
+ "method": "ATTEST",
+ "setting": "hybrid",
+ "budget": 10,
+ "task": "VideoPlaceButton",
+ "policy_files": {
+  "controller.py": "82448debd5710a3f90e08b891f999ac71776599b66e4c14ebb922327075eca4d",
+  "vpb.py": "c721865a39a51d6f923cc73460e8a8339345a4d3e354da31e57754c98a213e87"
+ },
+ "evaluation_episodes": 50
+}

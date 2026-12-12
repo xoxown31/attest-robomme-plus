@@ -1,0 +1,11 @@
+{
+ "method": "ATTEST",
+ "setting": "hybrid",
+ "budget": 10,
+ "task": "ButtonUnmask",
+ "policy_files": {
+  "controller.py": "6709741bd657767e4b96d8e57bc7ea7748f56023aec0d5ab317c8cf2c1ddfd65",
+  "perception.py": "6c472cb7117a49b601ae12e430ad6e7b89125e3938dbd0becfd3f7c4f35cd369"
+ },
+ "evaluation_episodes": 50
+}

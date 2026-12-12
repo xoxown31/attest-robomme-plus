@@ -1,0 +1,11 @@
+{
+ "method": "ATTEST",
+ "setting": "hybrid",
+ "budget": 10,
+ "task": "InsertPeg",
+ "policy_files": {
+  "controller.py": "76f2f44dd5837e546e28b79527d9ac2f6bfc9d969d24ebafb75c997ddcfd8599",
+  "holefind.py": "da9fd7afc863406c1e9464b6d6ee6560811dc4c84830d1ecce244239ebd0bb03"
+ },
+ "evaluation_episodes": 50
+}

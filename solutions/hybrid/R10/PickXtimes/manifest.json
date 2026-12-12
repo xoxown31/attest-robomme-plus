@@ -1,0 +1,12 @@
+{
+ "method": "ATTEST",
+ "setting": "hybrid",
+ "budget": 10,
+ "task": "PickXtimes",
+ "policy_files": {
+  "controller.py": "941409ff39277c46f1ddff804809e9e2915dae9d8013d9c1c91169cf4c8b4ae5",
+  "motion_model.py": "df7699fb684a90feca1197d096f685627e43341990ec8ff68e1064001e8b946d",
+  "perception.py": "0eec5caa86d15989dad6adfd9ccdfebf74ff766d20dc8e378959f507569383e6"
+ },
+ "evaluation_episodes": 50
+}

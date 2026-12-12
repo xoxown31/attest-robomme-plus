@@ -1,0 +1,11 @@
+{
+ "method": "ATTEST",
+ "setting": "hybrid",
+ "budget": 10,
+ "task": "MoveCube",
+ "policy_files": {
+  "controller.py": "683c55926178dd8fc546e3793ec3cb6a812d7d59d1b8a03c9057ae00b4115b7a",
+  "perceive.py": "73f6205e8aff9f71f78659a776082fc53d912f7846f580a4375a8501c85b3529"
+ },
+ "evaluation_episodes": 50
+}

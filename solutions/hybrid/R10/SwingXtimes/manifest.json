@@ -1,0 +1,11 @@
+{
+ "method": "ATTEST",
+ "setting": "hybrid",
+ "budget": 10,
+ "task": "SwingXtimes",
+ "policy_files": {
+  "controller.py": "15662b6a9860902d408d0844418158d7058814483ec792bdd9869feaa8cf48f6",
+  "perception.py": "643ffe5ded920c91d66c587fe082cedf0b1ec68b687169fe3858332aeda70b26"
+ },
+ "evaluation_episodes": 50
+}

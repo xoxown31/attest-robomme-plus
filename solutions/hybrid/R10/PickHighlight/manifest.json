@@ -1,0 +1,11 @@
+{
+ "method": "ATTEST",
+ "setting": "hybrid",
+ "budget": 10,
+ "task": "PickHighlight",
+ "policy_files": {
+  "controller.py": "85bd457c4b80dc13e1f98086537c14b05c4947c68b2bf196948c90cff75407c8",
+  "percep.py": "43e9082f51dc660a648051e5ad6981e33fff2d8ee22eb6f02c9bc917310e1ed1"
+ },
+ "evaluation_episodes": 50
+}

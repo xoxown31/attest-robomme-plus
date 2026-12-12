@@ -1,0 +1,11 @@
+{
+ "method": "ATTEST",
+ "setting": "hybrid",
+ "budget": 10,
+ "task": "StopCube",
+ "policy_files": {
+  "controller.py": "b789a255f7a17130eabc310d6807f15765ea7df8dcd5b163413a67043d286c05",
+  "sclib.py": "2e5ccada322a8086d5c1f3aae8a7158da29c9e9b56e6d11289bd15be4df5b253"
+ },
+ "evaluation_episodes": 50
+}
