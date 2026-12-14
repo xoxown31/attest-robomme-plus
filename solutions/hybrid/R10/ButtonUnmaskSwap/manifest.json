@@ -1,11 +1,11 @@
 {
- "method": "ATTEST",
- "setting": "hybrid",
- "budget": 10,
- "task": "ButtonUnmaskSwap",
- "policy_files": {
-  "controller.py": "8028cd50a15e07d331a6132a4d57dc50f373d9a493673cd9636b060288fb92e9",
-  "perc.py": "fdf64a189710cd7ee95f28e115ba959806f1490832218fb3c2a4f6c1403662d8"
- },
- "evaluation_episodes": 50
+  "method": "ATTEST",
+  "setting": "hybrid",
+  "budget": 10,
+  "task": "ButtonUnmaskSwap",
+  "policy_files": {
+    "controller.py": "8028cd50a15e07d331a6132a4d57dc50f373d9a493673cd9636b060288fb92e9",
+    "perc.py": "fdf64a189710cd7ee95f28e115ba959806f1490832218fb3c2a4f6c1403662d8"
+  },
+  "evaluation_episodes": 50
 }

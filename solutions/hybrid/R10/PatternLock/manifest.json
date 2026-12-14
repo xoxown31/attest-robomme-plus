@@ -1,13 +1,13 @@
 {
- "method": "ATTEST",
- "setting": "hybrid",
- "budget": 10,
- "task": "PatternLock",
- "policy_files": {
-  "controller.py": "1215e73c092e6f2a3978e1140e2f62530b0a119942711df632c6d1f988c91fb1",
-  "grid.py": "15b8bf27f9e4b17c260bb939e5d0e7f453481e056566e8d69a0a31b58c1da6a2",
-  "pattern.py": "9818311e315bcae1aab1e68d85ce6070aa7ec43f1f7dfcc1f0b383407d65235c",
-  "rod.py": "a01f5ad35f0b7a83abcc51c3b71f0121137108ba45f62fa15230276f938368c3"
- },
- "evaluation_episodes": 50
+  "method": "ATTEST",
+  "setting": "hybrid",
+  "budget": 10,
+  "task": "PatternLock",
+  "policy_files": {
+    "controller.py": "1215e73c092e6f2a3978e1140e2f62530b0a119942711df632c6d1f988c91fb1",
+    "grid.py": "15b8bf27f9e4b17c260bb939e5d0e7f453481e056566e8d69a0a31b58c1da6a2",
+    "pattern.py": "9818311e315bcae1aab1e68d85ce6070aa7ec43f1f7dfcc1f0b383407d65235c",
+    "rod.py": "a01f5ad35f0b7a83abcc51c3b71f0121137108ba45f62fa15230276f938368c3"
+  },
+  "evaluation_episodes": 50
 }

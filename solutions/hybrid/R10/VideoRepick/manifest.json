@@ -1,12 +1,12 @@
 {
- "method": "ATTEST",
- "setting": "hybrid",
- "budget": 10,
- "task": "VideoRepick",
- "policy_files": {
-  "controller.py": "ff33e3647a226ccb7c68f3373e8cd37247e2ebf33184d748b175fa462d4f85f4",
-  "perception.py": "4f43e53084ff46f722862c604bac884472fb10f12241166fd6520104bf6f366f",
-  "tracker.py": "944bc434fcacf751b4323e6e09bd23af4da1ba5b3506613100c45c6aec3e65ee"
- },
- "evaluation_episodes": 50
+  "method": "ATTEST",
+  "setting": "hybrid",
+  "budget": 10,
+  "task": "VideoRepick",
+  "policy_files": {
+    "controller.py": "ff33e3647a226ccb7c68f3373e8cd37247e2ebf33184d748b175fa462d4f85f4",
+    "perception.py": "4f43e53084ff46f722862c604bac884472fb10f12241166fd6520104bf6f366f",
+    "tracker.py": "944bc434fcacf751b4323e6e09bd23af4da1ba5b3506613100c45c6aec3e65ee"
+  },
+  "evaluation_episodes": 50
 }

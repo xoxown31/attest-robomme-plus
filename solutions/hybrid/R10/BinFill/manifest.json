@@ -1,11 +1,11 @@
 {
- "method": "ATTEST",
- "setting": "hybrid",
- "budget": 10,
- "task": "BinFill",
- "policy_files": {
-  "controller.py": "940afffcc75e770c69fd257abcf0138ee56f3e9e2d468beb45e15b1f543af843",
-  "percep.py": "6c0077fa887b9b899cba886287de3918224e2c3824d78c9aeb7ee006f2d17cc3"
- },
- "evaluation_episodes": 50
+  "method": "ATTEST",
+  "setting": "hybrid",
+  "budget": 10,
+  "task": "BinFill",
+  "policy_files": {
+    "controller.py": "940afffcc75e770c69fd257abcf0138ee56f3e9e2d468beb45e15b1f543af843",
+    "percep.py": "6c0077fa887b9b899cba886287de3918224e2c3824d78c9aeb7ee006f2d17cc3"
+  },
+  "evaluation_episodes": 50
 }

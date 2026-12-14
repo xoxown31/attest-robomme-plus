@@ -1,11 +1,11 @@
 {
- "method": "ATTEST",
- "setting": "hybrid",
- "budget": 10,
- "task": "RouteStick",
- "policy_files": {
-  "controller.py": "cb6b0b7fecd58a37a8273ed66a3fd7df55ea352af9cf389993c49a55d3cc8312",
-  "routelib.py": "1ab0434644e3e67c8a7b5694e5578474abc16e29c009b75869799dd6dd818197"
- },
- "evaluation_episodes": 50
+  "method": "ATTEST",
+  "setting": "hybrid",
+  "budget": 10,
+  "task": "RouteStick",
+  "policy_files": {
+    "controller.py": "cb6b0b7fecd58a37a8273ed66a3fd7df55ea352af9cf389993c49a55d3cc8312",
+    "routelib.py": "1ab0434644e3e67c8a7b5694e5578474abc16e29c009b75869799dd6dd818197"
+  },
+  "evaluation_episodes": 50
 }

@@ -73,7 +73,7 @@ stopped early with time and starts left.
   client (`ctrl_client.py`), perception service (`vision_server_s14.py`), demonstration export (`export_demos.py`).
 - `harness/template/attest/`: the agent's README and tools (`demotest.py`, `replay.py`, `demo.py`, `revision.py`, `vision.py`).
 - `harness/runtime_s14/`: the in-sandbox controller runner and its message protocol.
-- Development record and evaluation record: [archive](DEVELOPMENT_LOGS_URL).
+- Development record and evaluation record: [archive](https://github.com/xoxown31/attest-robomme-plus/releases/download/v1.1/attest-records-v1.1.tar.gz).
 
 ## Reproduce the evaluation
 
@@ -84,8 +84,8 @@ Requirements:
 - A Python environment for the perception service: torch, transformers, sam3, cotracker. Checkpoints: `facebook/sam3`,
   `IDEA-Research/grounding-dino-base`, CoTracker3 `scaled_offline.pth`, `facebook/dinov2-base`.
 
-Paths in the scripts were anonymized as `<ROOT>` (working directory), `<MODELS>` (checkpoint directory) and `<HOME>`;
-set them for your machine.
+Local paths in the scripts and logs were redacted with RoboMME's `scripts/plus_eval/privacy.py` (`[LOCAL_PATH]`, `[USER]`);
+set the working directory, checkpoint directory and environment paths for your machine.
 
 1. Start the perception service on a GPU:
    `python harness/host/vision_server_s14.py <ROOT>/vision.sock`
